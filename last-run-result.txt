@@ -1,4 +1,4 @@
-Run at 2026-12-03T15:07:14Z
+Run at 2026-12-04T20:21:10Z
 Checked SKUs: DIN66
 [{"sku":"DIN66","scraped_at":"2026-12-03T14:51:55.966+00:00","price_ex_gst":431.56,"cost_price":165.98,"click_collect_price":282.88,"branch_stock":true,"cca":680,"length_mm":275,"width_mm":175,"box_height_mm":190,"weight_kg":16,"holddown":"B3","terminal_type":"STD","assembly":"L"}]
 --- Aggregate stats (whole catalog) ---
@@ -6,23 +6,3 @@ Total rows: content-range: 0-165/166
 Rows with real price (>0): content-range: 0-165/166
 Rows with cost_price (>0): content-range: 0-165/166
 Rows with full specs (length_mm not null): content-range: 0-163/164
---- scrape-debug.txt ---
-SKU: NS60AL
-isLoggedIn: false
-htmlLength: 209559
-priceElementCount: 0
-priceElementText: ""
-title: "HCB Technologies Ltd."
-bodyClasses: (no body classes)
-hasUcProductNodeClass: false
-displayPriceElementCount: 0
-displayPriceClasses:
-
-MANUAL_PRICE_CHECK:
-(element not found - evaluate step may have failed)
-DIRECT_PRICE_CHECK (own request, not via ScrapingBee):
-skipped - productIds=0 cookieLen=824
-priceAreaHTML:
-(no parent found)
-PRICE_RELATED_SCRIPTS (0 found):
-
