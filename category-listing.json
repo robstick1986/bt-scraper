@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T20:48:35.261Z",
+  "generatedAt": "2026-12-14T03:27:37.571Z",
   "categories": "heavy-commercial,passenger-light-commercial",
   "items": [
     {
@@ -271,6 +271,11 @@
       "productPath": "/products/75650u",
       "sku": "75/650U",
       "category": "Ultra Start Battery 12 volt"
+    },
+    {
+      "productPath": "/products/a10",
+      "sku": "A10",
+      "category": "Automotgive Starting Battery"
     },
     {
       "productPath": "/products/a4",
