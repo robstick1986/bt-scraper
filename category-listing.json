@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:27:37.571Z",
+  "generatedAt": "2026-12-21T20:57:31.712Z",
   "categories": "heavy-commercial,passenger-light-commercial",
   "items": [
     {
@@ -261,6 +261,11 @@
       "productPath": "/products/75-650u",
       "sku": "75-650U",
       "category": "AUTOMOTIVE STARTING BATTERY"
+    },
+    {
+      "productPath": "/products/7525",
+      "sku": "75/25",
+      "category": "AGM STARTING BATTERY RED"
     },
     {
       "productPath": "/products/75650",
